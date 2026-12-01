@@ -155,12 +155,17 @@ test.describe('live and replay adapters', () => {
       else await route.fulfill({ status: 503, body: 'offline' });
     });
     await page.route('**/api/replay', route => route.fulfill({ status: 404, body: 'none' }));
+    await page.clock.install();
     await page.goto(indexUrl);
-    await expect(page.locator('#graph-count')).toHaveText('8 nodes · 9 edges');
-    await page.evaluate(() => window.__ASCENSION_MAP_VIEWER__.getState().live.connected = false);
-    await page.evaluate(() => window.__ASCENSION_MAP_VIEWER__.getState().live.failureCount += 1);
-    await page.waitForTimeout(50);
-    await expect(page.locator('#graph-count')).toHaveText('8 nodes · 9 edges');
+    const connection = page.locator('#connection-badge');
+    const graph = page.locator('#graph-count');
+    await expect(connection).toHaveText('Live');
+    await expect(graph).toHaveText('8 nodes · 9 edges');
+
+    await page.clock.fastForward(10_000);
+    await expect(connection).toHaveText('Disconnected');
+    await expect(page.locator('#notice-region')).toContainText('last complete frame remains visible');
+    await expect(graph).toHaveText('8 nodes · 9 edges');
   });
 });
 
