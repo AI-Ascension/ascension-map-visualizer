@@ -1,0 +1,80 @@
+{
+ "config_sha256": "49c38d02734507c6293afc1c3f4fec704969d03c9bd1df4b1661dd924e1b857a",
+ "fingerprint": "33b09bfde944427c139ae265c889ba49678f80953a8df17aaff79e4024cac529",
+ "inputs": {
+  "description": "Validate and render AI-Ascension map bundles offline as deterministic, read-only SVG and PNG views; planning package.",
+  "icon_sha256": null,
+  "language": "Rust",
+  "license": "MIT",
+  "override_sha256": "070b969cf38ce61e7d606c327466ccce2644c8469c50e36596b82ee9638fd5b6",
+  "owner": "AI-Ascension",
+  "repo": "ascension-map-visualizer",
+  "topics": [
+   "ai-ascension",
+   "map-visualization",
+   "project-planning",
+   "slay-the-spire-2",
+   "specification"
+  ],
+  "type": "workspace",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 79165,
+   "chips": [
+    {
+     "box": [
+      520,
+      256.0,
+      91.6,
+      38
+     ],
+     "kind": "attr",
+     "source": "override",
+     "text": "Offline"
+    },
+    {
+     "box": [
+      623.6,
+      256.0,
+      72.2,
+      38
+     ],
+     "kind": "attr",
+     "source": "override",
+     "text": "Rust"
+    },
+    {
+     "box": [
+      707.8,
+      256.0,
+      152.5,
+      38
+     ],
+     "kind": "attr",
+     "source": "override",
+     "text": "SVG and PNG"
+    }
+   ],
+   "fingerprint": "33b09bfde944427c139ae265c889ba49678f80953a8df17aaff79e4024cac529",
+   "icon_source": "family-wordmark",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1359701124,
+   "scale": 2,
+   "sha256": "b11436777f10d621f18b3f763e2e7892eb7be0c94808852b065584aa7a9fa2b0"
+  },
+  "card.svg": {
+   "bytes": 22136,
+   "fingerprint": "33b09bfde944427c139ae265c889ba49678f80953a8df17aaff79e4024cac529",
+   "repository_id": 1359701124,
+   "sha256": "6dde8d4a4e43a50ce9105d7ad50904b4e9d672ace99a56ce5fec3690ab54f415"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
